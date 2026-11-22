@@ -1,0 +1,146 @@
+.flex1
+    display: flex
+    gap: 1rem
+
+    .container-days-week
+        display: flex
+        align-items: start
+        flex-direction: column
+        justify-content: space-between
+
+        .day
+            display: flex
+            justify-content: space-between
+            align-items: center
+            width: 100%
+            padding: 0.5rem
+            border-radius: 18px
+            height: auto
+            background-color: #fff
+
+            .img-sevem-days
+                width: 3.2rem
+        
+
+   
+
+.container
+    display: flex
+    position: relative
+    // width:auto
+    height: 110px
+    flex-direction: column
+    justify-content: space-between
+    align-items: center
+    background: #fff
+    padding: 28px 32px
+    overflow: hidden
+    border-radius: 18px
+    font-family: 'Roboto', sans-serif
+    transition: 0.6s ease-out
+
+    &.expanded
+        height: 540px
+
+    .nameCity
+        margin-top: 1rem
+
+    .weather-box
+        display: flex
+        flex-direction: column
+        justify-content: center
+        align-items: center
+
+        .temperature
+            font-size: 4rem
+            font-weight: bold
+            
+        .descricao
+            font-size: 1.3rem
+            font-weight: 600
+
+    .image-icon
+        height: auto
+
+        .img-icone
+            display: flex
+            width: auto
+            height: 20vh
+
+    .search-box
+        display: flex
+        justify-content: space-between
+        align-items: center
+
+        .bi
+            font-size: 2rem
+    
+        .input
+            outline: none
+            border: none
+            font-size: 1.3rem
+            padding: 1rem
+            // width: 27rem
+
+            &::placeholder
+                font-size: 1.5rem
+
+        .fa-solid
+            outline: none
+            border: none
+            background-color: #fff 
+
+            .bi
+                font-size: 2rem
+                background-color: #fff
+
+    .weather-details
+        display: flex
+        justify-content: space-between
+        align-items: center
+        text-align: center
+        width: -webkit-fill-available
+
+        .humidity
+            display: flex
+            align-items: center
+
+            .bi-droplet-fill
+                font-size: 1.8rem
+
+            .title
+                font-size: 1.2rem
+
+            .data
+                font-size: 1.4rem
+                font-weight: bold
+
+        .wind
+            display: flex
+            align-items: center
+            
+            .bi-wind
+                font-size: 1.8rem
+
+            .title
+                font-size: 1.2rem
+
+            .data
+                font-size: 1.4rem
+                font-weight: bold
+
+
+    .not-found
+        display: flex
+        flex-direction: column
+        align-items: center
+            
+        .img-404
+            width: 22rem
+
+        .errorMessage
+            color: red
+
+.errorContainer
+    display: none
+    opacity: 0
